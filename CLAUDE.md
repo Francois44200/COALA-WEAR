@@ -4,7 +4,7 @@ Ce repo sert **uniquement le site international** https://coalawear.com : 14 lan
 
 Produit : COALA, *transfer garment* édité par Connect Link (Loos, Eurasanté). Boutique : https://shop.connectlink.fr (Shopify, séparée de ce repo).
 
-Builder.io est **abandonné** (déc. 2026) : tout le travail se fait ici, avec Claude Code. `AGENTS.md` et `.builder/` sont des restes de Builder : ne pas suivre leurs consignes (déploiement via MCP Netlify, push sur `main`, etc.).
+Builder.io est **abandonné** (déc. 2026) : tout le travail se fait ici, avec Claude Code. Ses fichiers (`AGENTS.md`, `.builder/`) et le serveur Express du template ont été supprimés ; les images sont hébergées dans `public/images/`, plus sur le CDN Builder.
 
 ## Règles de travail (obligatoires)
 
@@ -39,7 +39,8 @@ npm test               # vitest
 - `client/pages/*.tsx` : composants de page (noms historiques en français : `LaBlouseCoala`, `Devis`…).
 - `client/seo/pages.ts` : titles, descriptions, JSON-LD ; `client/components/coala/Seo.tsx` : balises Helmet.
 - `netlify/edge-functions/lang-redirect.ts` : redirection de `/` selon la langue (voir plus bas).
-- `server/`, `netlify/functions/api.ts`, `shared/api.ts` : serveur Express du template Builder, **inutilisé en production**.
+- `client/components/ui/` : seuls les composants réellement utilisés sont gardés (toasts, tooltip, menu déroulant du sélecteur de langue). Pour en ajouter un, utiliser shadcn (`components.json`) et ajouter le paquet Radix correspondant.
+- `public/images/` : photos et logo du site. Un `og:image` doit être une URL absolue.
 
 ## Netlify
 
@@ -80,4 +81,5 @@ npm test               # vitest
 
 ## Variables d'environnement
 
-`.env` n'est plus versionné (voir `.env.example` pour les noms). Aucune variable n'est nécessaire au build du site : `VITE_PUBLIC_BUILDER_KEY` (placeholder Builder, inutilisée) et `PING_MESSAGE` (lue seulement par `server/`) sont des restes du template.
+`.env` n'est plus versionné. **Aucune variable d'environnement n'est nécessaire** au build ni au site. Si une variable devient nécessaire, ajouter son nom (sans valeur) dans `.env.example` et la valeur dans Netlify (Project configuration → Environment variables).
+
