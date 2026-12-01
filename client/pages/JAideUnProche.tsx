@@ -100,7 +100,7 @@ function HeroVisual() {
     <div className="je-visual">
       <div className="je-visual-stage">
         <img
-          src="https://cdn.builder.io/api/v1/image/assets%2F33a0e32dc3d5463190cd2187a5e32ffb%2F513dfe4a239f4e3b9fd44a59bbeb753f"
+          src="/images/aidante-transfert.jpg"
           alt={t.imageAlt}
           style={{ position: "absolute", inset: 0, width: "100%", height: "100%", objectFit: "cover" }}
         />

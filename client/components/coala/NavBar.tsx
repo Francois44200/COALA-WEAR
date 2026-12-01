@@ -30,7 +30,7 @@ export function NavBar() {
         <div className="c-nav__left">
           <Link page="home" className="c-logo" aria-label={t.home}>
             <img
-              src="https://cdn.builder.io/api/v1/image/assets%2F33a0e32dc3d5463190cd2187a5e32ffb%2Fb05481afa26c4be590a522f19604a999?format=webp&width=800&height=1200"
+              src="/images/logo-coala.webp"
               alt="COALA"
               className="c-logo__img"
             />
