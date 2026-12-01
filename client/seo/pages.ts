@@ -5,7 +5,7 @@ import { HOSTED_LOCALES, LOCALE_INFO, type Locale } from "@/i18n/locales";
 import { SITE_URL, urlFor, type PageKey } from "@/i18n/routes";
 
 export const DEFAULT_OG_IMAGE =
-  "https://cdn.builder.io/api/v1/image/assets%2F33a0e32dc3d5463190cd2187a5e32ffb%2F3db594d5efc34d709b60baa2c75efe10?format=jpeg&width=1200";
+  "https://coalawear.com/images/og-home.jpg";
 
 const ORGANIZATION_LOGO = "https://shop.connectlink.fr/cdn/shop/files/Logo_COALA_carre.png";
 

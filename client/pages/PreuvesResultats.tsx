@@ -45,7 +45,7 @@ function useReveal() {
 
 /* ── Data (copy lives in @/i18n/content/results) ── */
 const HERO_IMAGE =
-  "https://cdn.builder.io/api/v1/image/assets%2F33a0e32dc3d5463190cd2187a5e32ffb%2F513dfe4a239f4e3b9fd44a59bbeb753f";
+  "/images/aidante-transfert.jpg";
 const TRUST_LOGOS = ["ADMR", "Adiaph", "Croix-Rouge française", "Synerpa", "Fehap", "AD-PA"];
 const CROSSLINK_PAGES = ["product", "quote", "faq"] as const;
 
